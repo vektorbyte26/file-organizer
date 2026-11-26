@@ -1,0 +1,8 @@
+{
+  "extensions": [
+    "pdf",
+    "txt",
+    "jpg"
+  ],
+  "mode": "preview"
+}
