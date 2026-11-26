@@ -2,7 +2,8 @@
   "extensions": [
     "pdf",
     "txt",
-    "jpg"
+    "jpg",
+    "png"
   ],
   "mode": "preview"
 }
